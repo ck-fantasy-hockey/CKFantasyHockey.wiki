@@ -2,7 +2,8 @@
 
 ### Your database should be pre-populated with sample data. At least three rows per table is expected. The sample data should illustrate a table's functionality, e.g. if the table is part of a many-to-many relationship, the sample data should depict M:M.
 
-Status: ```diff + DONE```
+Status: ```diff 
++ DONE```
 
 The database is pre-populated with sample data.
     
