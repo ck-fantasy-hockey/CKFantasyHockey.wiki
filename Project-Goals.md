@@ -1,8 +1,12 @@
 # Specifications
 
 ### Your database should be pre-populated with sample data. At least three rows per table is expected. The sample data should illustrate a table's functionality, e.g. if the table is part of a many-to-many relationship, the sample data should depict M:M.
+
+The database is pre-populated with sample data.
     
 ### Your database should have at least 4 entities and at least 4 relationships, 2  of which must be a many-to-many relationship (only one required).  The entities and relationships should implement the operational requirements of your project, see individual project steps for weekly instruction. 
+
+The database is composed of Leagues, Users, Teams, Players, TeamsPlayers(M:M) and LeaguesPlayers(M:M). There is a relationship between Teams and Leagues, Teams and Users, Players and TeamsPlayers, and Teams and Leagues. There are more, but this satisfies the minimum of 4 requirement.
 
 ### It should be possible to INSERT entries into every table individually.
 
