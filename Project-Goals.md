@@ -2,6 +2,8 @@
 
 ### Your database should be pre-populated with sample data. At least three rows per table is expected. The sample data should illustrate a table's functionality, e.g. if the table is part of a many-to-many relationship, the sample data should depict M:M.
 
+Status: ```diff + DONE```
+
 The database is pre-populated with sample data.
     
 ### Your database should have at least 4 entities and at least 4 relationships, 2  of which must be a many-to-many relationship (only one required).  The entities and relationships should implement the operational requirements of your project, see individual project steps for weekly instruction. 
@@ -9,6 +11,14 @@ The database is pre-populated with sample data.
 The database is composed of Leagues, Users, Teams, Players, TeamsPlayers(M:M) and LeaguesPlayers(M:M). There is a relationship between Teams and Leagues, Teams and Users, Players and TeamsPlayers, and Teams and Leagues. There are more, but this satisfies the minimum of 4 requirement.
 
 ### It should be possible to INSERT entries into every table individually.
+
+**Users** - You can create a new user at the landing page.
+**Leagues** - New leagues can be created on the join league page.
+**Teams** - New teams can be created after you select a league to join.
+**Players** - Players are populated from an external NHL API which was approved by our TA back in Step 0/1.
+**TeamsPlayers** - Players and Teams are added to TeamsPlayers upon team creation.
+**LeaguesPlayers** - Players and Leagues are added to LeaguesPlayers upon team creation.
+
 
 ### Every table should be used in at least one SELECT query. For the SELECT queries, it is fine to just display the content of the tables, but your website needs to also have the ability to search using text or filter using a dynamically populated list of properties. This search/filter functionality should be present for at least one entity. It is generally not appropriate to have only a single query that joins all tables and displays them.
 
